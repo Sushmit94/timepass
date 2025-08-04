@@ -1,0 +1,82 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "getgreet",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "newgreet",
+						"type": "string"
+					}
+				],
+				"name": "update",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"prac.sol": "greeting"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"prac.sol": {
+			"keccak256": "0x9fb7bd7e4ee6a466f26a0ada7b5e98b3ad406ff9db843d734362dbc079c0c0cd",
+			"urls": [
+				"bzz-raw://07ff9363f30f4da6d5831d48cdf8da6405e7b8c7890dc4333ba7d163bbca2c47",
+				"dweb:/ipfs/QmeA6ey31T4bVCiRva6EUx8o7UJ8UMYP7Rtab38xnm2aEv"
+			]
+		}
+	},
+	"version": 1
+}
